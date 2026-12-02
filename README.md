@@ -232,6 +232,12 @@ Inventory & Character Sheet
 | `△` | Switch to Character Sheet | Switch back to Inventory (after spending all Bonus Points if leveling up) |
 | `○` or `START` | Close Inventory|
 
+12/2/26, Version 0.8
+
+Updates:
+1. The quest system has been fixed.
+2. Minor bug fixes.
+
 11/28/26, Version 0.7.2
 
 Updates:
